@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hey there!&height=100&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hola%20soy%20Lucho!!&height=250&section=header"/>
 </p>
 
 <h1 align="center">
-  Let's Connect and have a Chat!💬
+  ¡Conectémonos y platicemos un rato!💬
 </h1>
 
 <p align="center">
@@ -11,14 +11,13 @@
   <img height="50" src="https://www.gamezluis.dev/favicon.ico"/>
 </a>
 <a href="https://www.linkedin.com/in/luis-gamez-aaa741215/">
-  <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg
-  "/>
+  <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"/>
 </a>
 </p>
 
 ---
 
-<h2> 👨🏻‍💻 &nbsp;About Me</h2>
+<h2> 👨🏻‍💻 &nbsp;Sobre mi</h2>
 
 ```yaml
 name: Luis Gámez
@@ -74,7 +73,7 @@ hobbies:
 
 ---
 
-<h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2>
+<h2> 🚀 &nbsp;Algunas herramientas que he usado y con las que he aprendido</h2>
 <p align="left">
 <img src="https://www.gamezluis.dev/skills/SpringBoot.svg" alt="SpringBoot" width="45" height="45"/>
 <img src="https://www.gamezluis.dev/skills/Java.svg" alt="Java" width="45" height="45"/>
